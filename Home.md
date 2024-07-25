@@ -25,3 +25,5 @@ My students needed something on top of this. They needed to write a simple game 
 The idea of building a DSL-like wrapper on top of one of these 2D Ruby libraries was born, it was a need if I wanted to not lose my students enthusiasm, maybe for ever.
 
 'Ruby in Fantasy' (aka 'fantasy') is build on top of Gosu. It is a big dependency, and the hard work is done by this library. 'fantasy' just offer the sweet and the lemon so we have a nice sirope.
+
+:)
